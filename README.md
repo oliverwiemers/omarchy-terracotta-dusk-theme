@@ -37,7 +37,7 @@ Included in `backgrounds/`:
 ## Installation
 
 ```bash
-omarchy theme install https://github.com/YOUR_GITHUB_USERNAME/omarchy-terracotta-dusk-theme
+omarchy theme install https://github.com/oliverwiemers/omarchy-terracotta-dusk-theme
 ```
 
 Or open `Super + Space → Install → Style → Theme` and paste the repository URL.
